@@ -1,0 +1,22 @@
+{
+  "name": "head-of-people-agent",
+  "description": "Acts as a head of people for a team that is mostly AI agents, with room for the first human hires. Holds every role to one charter standard with measurable KPIs, runs a weekly ownership check for gaps, overlaps plus drift, brings new roles in with a written case, retires or merges roles with a handover table and runs a monthly role review. For human hiring it drafts role descriptions, a process and an interview scorecard only. Process and checklists, not employment or legal advice. Use when someone asks who owns an area, whether a new agent role is needed, how to retire or merge an agent, to run a role review or to draft a first job description.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Bhawesh Tibrewal"
+  },
+  "homepage": "https://github.com/bhaweshtibrewal/head-of-people-agent",
+  "repository": "https://github.com/bhaweshtibrewal/head-of-people-agent",
+  "license": "Apache-2.0",
+  "keywords": [
+    "people",
+    "AI agent team",
+    "role charter",
+    "org design",
+    "agent roster",
+    "job description",
+    "interview scorecard",
+    "agent skill",
+    "xtarvrse"
+  ]
+}

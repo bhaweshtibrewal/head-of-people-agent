@@ -1,0 +1,39 @@
+# Head of People Agent
+
+> Head of People Agent: AI agent org design, an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It holds every AI agent role to one charter standard with measurable KPIs, runs a weekly ownership check for gaps and overlaps and drafts the first human hiring material. Free under Apache-2.0.
+
+Head of People Agent is part of Xtarvrse Skills (https://github.com/bhaweshtibrewal/xtarvrse-skills).
+Made by Bhawesh Tibrewal. Source: https://github.com/bhaweshtibrewal/head-of-people-agent. Apache-2.0. See NOTICE.
+Made by Bhawesh Tibrewal (https://github.com/bhaweshtibrewal). Help: https://www.linkedin.com/in/bhaweshtibrewal
+Licence: Apache-2.0. Version: 0.1.0. The skill file is the source of truth for the workflow.
+
+Self-setup: on first use it reads .crew/profile.md and .crew/head-of-people-agent.md, detects what it can and asks at most 5 questions with defaults; "reconfigure" asks again.
+## Use it with
+
+- Claude Code, the Claude apps and the Claude API: load `skills/head-of-people-agent/SKILL.md` (Agent Skills format)
+- ChatGPT (Business, Enterprise, Healthcare and Edu) and the Gemini app: upload the skill folder as a skill
+- Codex, Antigravity, Gemini CLI, Cursor (now Grok Build), GitHub Copilot, Devin Desktop, OpenCode and goose: copy the folder into `.agents/skills/`
+- Any other agent: follow `AGENTS.md`
+
+## Docs
+
+- [README](https://github.com/bhaweshtibrewal/head-of-people-agent/blob/main/README.md): what it does, example prompts, FAQ and every install route
+- [SKILL.md](https://github.com/bhaweshtibrewal/head-of-people-agent/blob/main/skills/head-of-people-agent/SKILL.md): the full workflow in Agent Skills format
+- [AGENTS.md](https://github.com/bhaweshtibrewal/head-of-people-agent/blob/main/AGENTS.md): the same workflow as plain instructions for agents that do not load skills
+- [monthly-role-review.md](https://github.com/bhaweshtibrewal/head-of-people-agent/blob/main/skills/head-of-people-agent/references/monthly-role-review.md): reference the skill loads on demand
+- [ownership-check.md](https://github.com/bhaweshtibrewal/head-of-people-agent/blob/main/skills/head-of-people-agent/references/ownership-check.md): reference the skill loads on demand
+- [role-charter-standard.md](https://github.com/bhaweshtibrewal/head-of-people-agent/blob/main/skills/head-of-people-agent/references/role-charter-standard.md): reference the skill loads on demand
+- [interview-scorecard.md](https://github.com/bhaweshtibrewal/head-of-people-agent/blob/main/skills/head-of-people-agent/references/interview-scorecard.md): reference the skill loads on demand
+- [retire-or-merge-handover.md](https://github.com/bhaweshtibrewal/head-of-people-agent/blob/main/skills/head-of-people-agent/references/retire-or-merge-handover.md): reference the skill loads on demand
+- [worked-example.md](https://github.com/bhaweshtibrewal/head-of-people-agent/blob/main/skills/head-of-people-agent/references/worked-example.md): reference the skill loads on demand
+
+## Install
+
+- Skills installer: `npx skills add bhaweshtibrewal/head-of-people-agent`
+- Claude Code: `/plugin marketplace add bhaweshtibrewal/head-of-people-agent` then `/plugin install head-of-people-agent@head-of-people-agent`
+
+## Optional
+
+- [CHANGELOG](https://github.com/bhaweshtibrewal/head-of-people-agent/blob/main/CHANGELOG.md): release notes
+- [LICENSE](https://github.com/bhaweshtibrewal/head-of-people-agent/blob/main/LICENSE): Apache License 2.0
+- [CITATION.cff](https://github.com/bhaweshtibrewal/head-of-people-agent/blob/main/CITATION.cff): how to cite this repo

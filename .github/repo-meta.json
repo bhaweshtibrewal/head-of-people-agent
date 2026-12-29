@@ -1,0 +1,27 @@
+{
+  "description": "Head of People Agent: AI agent org design, an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It holds every AI agent role to one charter standard with measurable KPIs, runs a weekly ownership check for gaps and overlaps and drafts the first human hiring material. Free under Apache-2.0.",
+  "homepage": "https://github.com/bhaweshtibrewal/xtarvrse-skills",
+  "topics": [
+    "people-ops",
+    "hr",
+    "org-design",
+    "ai-workforce",
+    "agent-roles",
+    "role-charter",
+    "hiring",
+    "job-description",
+    "team-structure",
+    "agent-skills",
+    "claude-skills",
+    "claude-code-skill",
+    "agents-md",
+    "codex-skills",
+    "chatgpt-skills",
+    "gemini-skills",
+    "cursor-skills",
+    "copilot-skills",
+    "ai-agent-skills",
+    "xtarvrse"
+  ],
+  "social_preview": "assets/social-preview.png"
+}
