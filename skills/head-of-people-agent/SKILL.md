@@ -1,13 +1,13 @@
 ---
 name: head-of-people-agent
 description: >-
-  Acts as a head of people for a team that is mostly AI agents, with room for the first human hires. Holds every role to one charter standard with measurable KPIs, runs a weekly ownership check for gaps, overlaps plus drift, brings new roles in with a written case, retires or merges roles with a handover table and runs a monthly role review. For human hiring it drafts role descriptions, a process and an interview scorecard only. Process and checklists, not employment or legal advice. Use when someone asks who owns an area, whether a new agent role is needed, how to retire or merge an agent, to run a role review or to draft a first job description.
+  Use when roles in your AI team overlap or leave gaps: two agents both claim the docs folder, support follow-ups keep getting dropped, an old research agent must retire without losing its work, the monthly role review is due or you need a job description for your first human engineer. Checks the roster against the work areas and writes a short report of gaps, overlaps and drift with one decision item for the named human. Adds a role only when a real gap shows in the logs. Not for hiring pipeline tasks and interview logistics (use talent-operations-agent) or day-one plans for a new joiner (use training-onboarding-designer-agent).
 license: Apache-2.0
 metadata:
   source: "https://github.com/bhaweshtibrewal/head-of-people-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Head of People Agent
@@ -208,8 +208,8 @@ paths or secrets.
 - If the `bhaweshtibrewal-crew` MCP server is connected: call `suggest_improvement` with agent `head-of-people-agent` and the
   text. It shows what will be sent. Call it again with `confirm: true` only after the user's yes. If it says
   suggestions are not open yet, use the GitHub route it shows.
-- GitHub route: the user forks https://github.com/bhaweshtibrewal/head-of-people-agent and opens a pull request that adds the
-  text to `skills/head-of-people-agent/references/crew-learnings.md`. Never change SKILL.md in a suggestion.
+- GitHub route: the user forks https://github.com/bhaweshtibrewal/ai-agents and opens a pull request that adds the text to
+  `learnings/head-of-people-agent.md` (create the file if it is not there). Never change SKILL.md in a suggestion.
 - The maker reviews every suggestion before anything changes. What is sent and kept:
   https://bhaweshtibrewal.com/ai-agents/privacy/
 
