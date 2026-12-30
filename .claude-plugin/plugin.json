@@ -1,7 +1,7 @@
 {
   "name": "head-of-people-agent",
   "description": "Use when roles in your AI team overlap or leave gaps: two agents both claim the docs folder, support follow-ups keep getting dropped, an old research agent must retire without losing its work, the monthly role review is due or you need a job description for your first human engineer. Checks the roster against the work areas and writes a short report of gaps, overlaps and drift with one decision item for the named human. Adds a role only when a real gap shows in the logs. Not for hiring pipeline tasks and interview logistics (use talent-operations-agent) or day-one plans for a new joiner (use training-onboarding-designer-agent).",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "author": {
     "name": "Bhawesh Tibrewal"
   },
