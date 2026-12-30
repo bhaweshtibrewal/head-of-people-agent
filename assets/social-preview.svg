@@ -124,27 +124,27 @@
 <line x1="918.6" y1="388.9" x2="1037.7" y2="142.6" stroke="#FFA066" stroke-opacity="0.35" stroke-width="1.2"/>
 <line x1="1191.8" y1="252.8" x2="1155.2" y2="141.7" stroke="#FFA066" stroke-opacity="0.35" stroke-width="1.2"/>
 <line x1="1191.8" y1="252.8" x2="1194.3" y2="104.1" stroke="#FFA066" stroke-opacity="0.35" stroke-width="1.2"/>
-<circle cx="737.1" cy="60.9" r="20" fill="url(#halo)"/>
+<circle cx="737.1" cy="60.9" r="20" fill="#FFA066" fill-opacity=".14"/>
 <circle cx="737.1" cy="60.9" r="4.2" fill="#FFA066"/>
-<circle cx="737.1" cy="60.9" r="9" fill="none" stroke="#FFA066" stroke-opacity=".45"/>
-<circle cx="1037.7" cy="142.6" r="20" fill="url(#halo)"/>
+<circle cx="737.1" cy="60.9" r="9" fill="none" stroke="#FFA066" stroke-opacity=".5"/>
+<circle cx="1037.7" cy="142.6" r="20" fill="#FFA066" fill-opacity=".14"/>
 <circle cx="1037.7" cy="142.6" r="4.2" fill="#FFA066"/>
-<circle cx="1037.7" cy="142.6" r="9" fill="none" stroke="#FFA066" stroke-opacity=".45"/>
-<circle cx="1194.3" cy="104.1" r="20" fill="url(#halo)"/>
+<circle cx="1037.7" cy="142.6" r="9" fill="none" stroke="#FFA066" stroke-opacity=".5"/>
+<circle cx="1194.3" cy="104.1" r="20" fill="#FFA066" fill-opacity=".14"/>
 <circle cx="1194.3" cy="104.1" r="4.2" fill="#FFA066"/>
-<circle cx="1194.3" cy="104.1" r="9" fill="none" stroke="#FFA066" stroke-opacity=".45"/>
-<circle cx="1155.2" cy="141.7" r="20" fill="url(#halo)"/>
+<circle cx="1194.3" cy="104.1" r="9" fill="none" stroke="#FFA066" stroke-opacity=".5"/>
+<circle cx="1155.2" cy="141.7" r="20" fill="#FFA066" fill-opacity=".14"/>
 <circle cx="1155.2" cy="141.7" r="4.2" fill="#FFA066"/>
-<circle cx="1155.2" cy="141.7" r="9" fill="none" stroke="#FFA066" stroke-opacity=".45"/>
-<circle cx="821.5" cy="435.1" r="20" fill="url(#halo)"/>
+<circle cx="1155.2" cy="141.7" r="9" fill="none" stroke="#FFA066" stroke-opacity=".5"/>
+<circle cx="821.5" cy="435.1" r="20" fill="#FFA066" fill-opacity=".14"/>
 <circle cx="821.5" cy="435.1" r="4.2" fill="#FFA066"/>
-<circle cx="821.5" cy="435.1" r="9" fill="none" stroke="#FFA066" stroke-opacity=".45"/>
-<circle cx="918.6" cy="388.9" r="20" fill="url(#halo)"/>
+<circle cx="821.5" cy="435.1" r="9" fill="none" stroke="#FFA066" stroke-opacity=".5"/>
+<circle cx="918.6" cy="388.9" r="20" fill="#FFA066" fill-opacity=".14"/>
 <circle cx="918.6" cy="388.9" r="4.2" fill="#FFA066"/>
-<circle cx="918.6" cy="388.9" r="9" fill="none" stroke="#FFA066" stroke-opacity=".45"/>
-<circle cx="1191.8" cy="252.8" r="20" fill="url(#halo)"/>
+<circle cx="918.6" cy="388.9" r="9" fill="none" stroke="#FFA066" stroke-opacity=".5"/>
+<circle cx="1191.8" cy="252.8" r="20" fill="#FFA066" fill-opacity=".14"/>
 <circle cx="1191.8" cy="252.8" r="4.2" fill="#FFA066"/>
-<circle cx="1191.8" cy="252.8" r="9" fill="none" stroke="#FFA066" stroke-opacity=".45"/>
+<circle cx="1191.8" cy="252.8" r="9" fill="none" stroke="#FFA066" stroke-opacity=".5"/>
 <circle cx="692.8" cy="457.5" r="1.1" fill="#7C776E" fill-opacity=".5"/>
 <circle cx="442.1" cy="388.1" r="1.1" fill="#7C776E" fill-opacity=".5"/>
 <circle cx="861.6" cy="89.3" r="0.5" fill="#7C776E" fill-opacity=".5"/>
@@ -207,9 +207,9 @@
 <circle cx="591.2" cy="30.2" r="0.5" fill="#7C776E" fill-opacity=".5"/>
 <rect width="1280" height="640" fill="url(#fade)"/>
 </g>
-<rect x="72" y="68" width="278" height="30" rx="15" fill="#15151A" stroke="#2A2A31"/>
+<rect x="72" y="68" width="404" height="30" rx="15" fill="#15151A" stroke="#2A2A31"/>
 <circle cx="89" cy="83" r="4.5" fill="#FFA066"/>
-<text x="103" y="88" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" letter-spacing="1.4" fill="#B9B4AA">XTARVRSE SKILLS  ·  PEOPLE</text>
+<text x="103" y="88" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" letter-spacing="1.4" fill="#B9B4AA">BHAWESH TIBREWAL  ·  AI AGENT  ·  PEOPLE</text>
 <text x="69" y="281" font-family="Geist, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-1.9" fill="#F6F3EC">Head of People Agent</text>
 <text x="72" y="335" font-family="Geist, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="28" fill="#B9B4AA">Hold AI agent roles to one charter and find</text>
 <text x="72" y="372" font-family="Geist, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="28" fill="#B9B4AA">ownership gaps</text>
