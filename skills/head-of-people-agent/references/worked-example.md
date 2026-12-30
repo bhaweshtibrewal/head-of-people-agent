@@ -4,7 +4,7 @@ Invented company, invented numbers. It shows the full run from inputs to the dec
 
 ## Inputs
 
-Company A runs 7 AI roles and 1 human lead. The roster and the work areas list show 9 areas:
+Company A runs 8 AI roles and 1 human lead. The roster and the work areas list show 9 areas:
 
 | Area | Claimed by | Count |
 |---|---|---|
@@ -56,5 +56,5 @@ the roster owner as a note.
 
 ## Two weeks later
 
-The support role's new KPI ("share of follow-ups sent within one working day") reads 94 percent. Missed follow-ups
-fell from 11 to 1. Keep.
+The support role's new KPI ("share of follow-ups sent within one working day") reads 94 percent. One follow-up
+was missed in these two weeks, against 11 in the 30 days before. Keep.
