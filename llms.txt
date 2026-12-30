@@ -1,13 +1,13 @@
 # Head of People Agent
 
-> Head of People Agent: AI agent org design, an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It holds every AI agent role to one charter standard with measurable KPIs, runs a weekly ownership check for gaps and overlaps and drafts the first human hiring material. Free under Apache-2.0.
+> Head of People Agent: an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It compares an employee, a contractor and an AI agent in money and time, then gives you the advert, a paid work sample with a marking key and a day 30 check. It drafts and a human decides. Free under Apache-2.0.
 
 Head of People Agent is part of Bhawesh Tibrewal's AI Crew (https://github.com/bhaweshtibrewal/ai-agents).
 Made by Bhawesh Tibrewal. Source: https://github.com/bhaweshtibrewal/head-of-people-agent. Apache-2.0. See NOTICE.
 Made by Bhawesh Tibrewal (https://github.com/bhaweshtibrewal). Help: https://www.linkedin.com/in/bhaweshtibrewal
-Licence: Apache-2.0. Version: 0.4.0. The skill file is the source of truth for the workflow.
+Licence: Apache-2.0. Version: 0.5.0. The skill file is the source of truth for the workflow.
 
-Self-setup: on first use it reads .crew/profile.md and .crew/head-of-people-agent.md, detects what it can and asks at most 5 questions with defaults; "reconfigure" asks again.
+Self-setup: on first use it reads .crew/profile.md and .crew/head-of-people-agent.md, uses defaults, does the task and offers to save the answers after; "reconfigure" asks again.
 ## Use it with
 
 - Claude Code, the Claude apps and the Claude API: load `skills/head-of-people-agent/SKILL.md` (Agent Skills format)

@@ -7,67 +7,60 @@
 
 # Head of People Agent: AI agent org design
 
-<h3>Find the job nobody owns and the one two roles both claim.</h3>
+<h3>Person, contractor or AI agent: see the cost and the month your cash ends before you hire.</h3>
 
 Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
-<a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-licence-dark.svg"><img src="assets/badge-licence-light.svg" alt="Licence: APACHE-2.0" height="30"></picture></a> <a href="CHANGELOG.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-version-dark.svg"><img src="assets/badge-version-light.svg" alt="Version: 0.4.0" height="30"></picture></a> <a href="https://www.npmjs.com/package/bhaweshtibrewal-crew"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-mcp-dark.svg"><img src="assets/badge-mcp-light.svg" alt="Mcp: ON NPM" height="30"></picture></a> <a href="https://bhaweshtibrewal.com/ai-agents/head-of-people-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-site-dark.svg"><img src="assets/badge-site-light.svg" alt="Website of the crew" height="30"></picture></a>
+<a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-licence-dark.svg"><img src="assets/badge-licence-light.svg" alt="Licence: APACHE-2.0" height="30"></picture></a> <a href="CHANGELOG.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-version-dark.svg"><img src="assets/badge-version-light.svg" alt="Version: 0.5.0" height="30"></picture></a> <a href="https://www.npmjs.com/package/bhaweshtibrewal-crew"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-mcp-dark.svg"><img src="assets/badge-mcp-light.svg" alt="Mcp: ON NPM" height="30"></picture></a> <a href="https://bhaweshtibrewal.com/ai-agents/head-of-people-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-site-dark.svg"><img src="assets/badge-site-light.svg" alt="Website of the crew" height="30"></picture></a>
 
 <h3><a href="#quick-install">Install</a> &nbsp;·&nbsp; <a href="https://github.com/bhaweshtibrewal/ai-agents">The whole AI crew</a></h3>
 
-<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="From the worked example: a gap in support follow-ups is found, and the report asks for one change to a role charter." width="100%"></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="A captured run of hire_cost.py with invented numbers: an employee costs 22,648 a year and leaves 10.2 months of cash, a contractor 34,960 and 8.7 months, an agent 1,800 and 14.5 months with 8 hours a week left to the founder." width="100%"></picture></p>
 
 </div>
 
-**Head of People Agent** is a free, open-source AI agent skill. It holds AI agent roles to one charter standard, finds ownership gaps and overlaps, runs role reviews and drafts first human hiring material. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
+**Head of People Agent** is a free, open-source AI agent skill. It starts from two weeks of real hours, compares the three options in money and time, then gives you the advert, a paid work sample with a marking key, reference questions and a day 30 check. With many AI agents it also finds the job nobody owns. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
 
 ## What it does
 
-<h3>Two owners become one</h3>
+<h3>The sum before the advert</h3>
 
-<img align="right" src="assets/row-1.svg" alt="Two owners become one: quoted from the worked example" width="470">
+A small script puts an employee, a contractor and an AI agent side by side: the cost of a year with US or UK employer
+costs, the cost of a useful hour, how long your cash lasts after it and the hours it takes from you. The picture above is
+a real run with invented numbers.
 
-When two roles claim a folder it picks the owner from the written mission and names who is consulted.
+<h3>A paid task with traps and a key</h3>
 
-<br clear="all">
-
-<h3>The roster and the files must agree</h3>
-
-<img align="right" src="assets/row-2.svg" alt="The roster and the files must agree: quoted from the worked example" width="470">
-
-It catches a role whose file says one thing while the roster says another and says which is right.
-
-<br clear="all">
-
-<h3>Only role changes reach you</h3>
-
-<img align="right" src="assets/row-3.svg" alt="Only role changes reach you: quoted from the worked example" width="470">
-
-The report asks the human for a decision only where a role must change.
-
-<br clear="all">
+Three tasks of 90 minutes for support, content and a developer. Each has a trap that a careless reader falls into (one is
+a message that changes the bank details). A key of 10 points marks everybody the same way.
 
 **What it won't do:** hiring pipeline tasks and interview logistics (use the [Talent Operations Agent](https://github.com/bhaweshtibrewal/talent-operations-agent)) or day-one plans for a new joiner (use the [Training Onboarding Designer Agent](https://github.com/bhaweshtibrewal/training-onboarding-designer-agent)).
 
 <details>
 <summary><b>Everything it does, in full</b></summary>
 
-The skill turns your agent into a head of people for an AI agent team. It:
+1. **Is there a job?** Two weeks of hours, each line marked same, judge, once or you.
+2. **The cost.** Employee, contractor and agent, with sources and dates for the employer's part.
+3. **Contractor or employee.** The signs that decide, with the official pages. A professional checks your case.
+4. **Choosing.** An advert with the pay in it, one paid task with a key and five questions for a reference.
+5. **Day 30.** Go on, change or stop, agreed on day one.
+6. **Many AI agents.** Gaps, overlaps, a new role, a retirement without losing work and the monthly review.
 
-1. Holds every role to one charter standard, with KPI examples for writers, reviewers, engineers, researchers and dispatchers.
-2. Runs a weekly ownership check for gaps, overlaps and settings drift.
-3. Brings in a new AI role with a written case, a charter and a two-week onboarding review.
-4. Retires or merges a role with a handover table, so no area, routine or open task is left unowned.
-5. Runs a monthly role review that ends in one decision per role.
-6. Drafts role descriptions, a hiring process and an interview scorecard for the first human hires.
-7. **Self-setup.** On first use it reads `.crew/profile.md` and `.crew/head-of-people-agent.md`, detects what it can and asks at most 5 questions with defaults (never a secret, never over your edits).
+It drafts. A named human decides, contacts people and signs. Both worked examples are in `references/`.
 
-It hands file edits to Talent Operations Agent (`talent-operations-agent`) and scoring to AI Performance Coach Agent (`ai-performance-coach-agent`). It decides what to propose.
+</details>
 
-**Not employment or legal advice.** A qualified professional reviews anything that affects a real person.
+<details>
+<summary><b>Repeat the runs on this page</b></summary>
 
-The references folder holds the role charter standard, the ownership check, the monthly role review, the handover
-template, the interview scorecard and one invented worked example.
+The terminal at the top is a captured run of the files in this repo. Nothing in it was edited, long lines are only
+wrapped. To repeat it:
+
+```bash
+git clone https://github.com/bhaweshtibrewal/head-of-people-agent
+cd head-of-people-agent
+python3 -I skills/head-of-people-agent/scripts/hire_cost.py --hours 20 --cash 60000 --burn 4000 --salary 42000 --rate 38 --country us --agent-month 150 --agent-share 0.6
+```
 
 </details>
 
@@ -101,28 +94,30 @@ Setup lines for other clients are in the [MCP server README](https://github.com/
 ## First run
 
 Install it and ask for a task. The first time, it looks for `.crew/profile.md` (facts every crew member shares) and
-`.crew/head-of-people-agent.md` (this role's answers). If they are missing it detects what it can from your project, asks at most
-5 short questions with a default for each and shows what it will save before saving it. Say "skip" to use the
-defaults and get the task done now, or "reconfigure" later to change the answers. It never stores a secret (only the
+`.crew/head-of-people-agent.md` (this role's answers). If they are missing it uses its
+defaults, does the task and then offers to save your answers, showing every line first. Say "reconfigure" later to
+change them. It never stores a secret (only the
 name of an environment variable) and never overwrites a line you edited.
 
 ## How it works
 
-1. The skill is one folder: `skills/head-of-people-agent/SKILL.md` plus 6 reference files that load only when a step needs them.
+1. The skill is one folder: `skills/head-of-people-agent/SKILL.md` plus 10 reference files that load only when a step needs them.
 2. The agent loads it when a request matches the skill's description, or when it is asked for by name.
 3. It follows the written workflow step by step and asks only for what is missing.
-4. The skill is plain Markdown: no binary, no background process and no account.
+4. The skill is Markdown plus `scripts/hire_cost.py`, Python with the standard library only. It uses no network, no background
+   process and no account.
 
 ## Rules it follows
 
 From `SKILL.md`, word for word:
 
-- Work in short, plain sentences.
-- Propose changes. Never change the org chart, a reporting line or an installed role yourself.
-- Every role change ends as one decision for a named human, with the validation output attached.
-- Do not reach out to job seekers, offer anyone a position or put a real name in any team file.
-- Base every case on evidence: logs, escalations, missed work, review scores.
-- Never print or store a secret.
+- Drafts only. Never contact a candidate, offer anybody a position or name a real person in a shared file.
+- No hire without two weeks of written hours. Being tired is not a job description.
+- Every tax or legal number has its source and date. What you could not confirm says so.
+- The same task, time and marking key for everybody. Never score a name, an age, an accent, a school or a gap in a CV.
+- A work sample is paid and is never used in the business without an agreement.
+- What a contractor is called does not decide what they are. Two signs of an employee: ask a professional first.
+- Say plainly when the answer is "do not hire".
 
 </details>
 
@@ -133,15 +128,18 @@ From `SKILL.md`, word for word:
 
 The skill loads when a request looks like one of these:
 
-- "Two agents both claim the docs folder. Who owns it?"
-- "We keep dropping support follow-ups. Do we need a new role?"
-- "Retire the old research agent without losing its work."
-- "Run the monthly role review."
+- "I need help. Should I hire, take a contractor or build an agent?"
+- "What does a first employee really cost me?"
 - "Draft a job description for our first human engineer."
+- "Give me a work sample for a support person and how to mark it."
+- "I have two reference calls. What do I ask?"
+- "It is day 30. Does this person stay?"
+- "Two agents both claim the docs folder. Who owns it?" or "Retire the old research agent without losing its work."
 
 ## Example prompts
 
 ```text
+I think I need a support person. Here is my week, my cash and what I lose each month. What should I do?
 Run the weekly ownership check across our agents folder and roster.
 Our QA agent and our release agent both claim the test reports folder. Propose who owns it.
 Draft the case and charter for a new customer onboarding agent, with three measurable KPIs.
@@ -190,7 +188,7 @@ mkdir -p ~/.agents/skills && cp -R head-of-people-agent/skills/head-of-people-ag
 
 ### What is Head of People Agent?
 
-Head of People Agent is a free, open-source AI agent skill published as part of Bhawesh Tibrewal's AI Crew. It holds AI agent roles to one charter standard, finds ownership gaps and overlaps, runs role reviews and drafts first human hiring material.
+Head of People Agent is a free, open-source AI agent skill published as part of Bhawesh Tibrewal's AI Crew. It compares an employee, a contractor and an AI agent in money and time, then gives you the advert, a paid work sample with a marking key and a day 30 check. It drafts and a human decides.
 
 ### Is Head of People Agent a Claude skill?
 
@@ -268,6 +266,8 @@ Installer commands change between versions. If one fails, check it against your 
 
 ```text
 skills/head-of-people-agent/SKILL.md          the workflow (Agent Skills format)
+skills/head-of-people-agent/scripts/hire_cost.py   employee, contractor or agent: cost and cash
+tests/                            standard-library tests (python3 -I tests/run_all.py)
 skills/head-of-people-agent/references/playbooks, templates and checklists
 AGENTS.md                         the same workflow for other agents
 tools/check_repo.py               lint: leaks, ids, contact details, house style

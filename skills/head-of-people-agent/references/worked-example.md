@@ -1,60 +1,42 @@
-# Worked example: weekly ownership check at Company A
+# Worked example: a founder who wants to hire for support
 
-Invented company, invented numbers. It shows the full run from inputs to the decision item.
+Invented company, invented numbers. Company A is one founder in the US, 60,000 in the bank, 4,000 a month more out than
+in. She wants "a full-time support person". Her log of two weeks says something else:
 
-## Inputs
-
-Company A runs 8 AI roles and 1 human lead. The roster and the work areas list show 9 areas:
-
-| Area | Claimed by | Count |
+| Work | Hours a week | Mark |
 |---|---|---|
-| docs/ | technical writer role, support role | 2 |
-| release notes | technical writer role | 1 |
-| test reports/ | QA role, release role | 2 |
-| support follow-ups (routine) | none | 0 |
-| research briefs/ | research role | 1 |
-| weekly metrics dashboard | analyst role | 1 |
-| task board | dispatcher role | 1 |
-| brand assets/ | design role | 1 |
-| incident log | release role | 1 |
+| the same twelve questions | 12 | same |
+| angry or money questions | 5 | judge |
+| calls with trial customers | 3 | you |
 
-The validator also flags one difference: the roster lists the research role on a small model, but its file names a
-larger one.
+## The sum
 
-## Findings
-
-1. **Gap:** support follow-ups. 11 follow-ups were missed in the last 30 days (from the support log).
-2. **Overlap:** docs/. The writer's mission names documentation. The support role only adds help answers.
-3. **Overlap:** test reports/. The QA mission names test evidence. The release role only reads it.
-4. **Drift:** research role model. The file changed 3 weeks ago after a quality review. The file is right.
-
-## Report
+`python3 -I scripts/hire_cost.py --hours 20 --cash 60000 --burn 4000 --salary 42000 --rate 38 --country us --agent-month 150 --agent-share 0.6`
 
 ```text
-Ownership check, week of 2026-03-09
-
-Gaps
-  support follow-ups | support role | it already handles first replies; 11 misses in 30 days
-
-Overlaps
-  docs/ | claimed by technical writer role, support role | owner: technical writer, consulted: support | mission names docs
-  test reports/ | claimed by QA role, release role | owner: QA, consulted: release | release only reads it
-
-Drift
-  research role | roster says small model, file says larger model | file is right (review on 2026-02-16) | roster owner
-
-Decisions needed (role changes only)
-  1. Add "Runs support follow-ups daily" to the support role charter. Cost of doing nothing: about 11 misses a month.
+The job: 20 hours a week. Today your cash lasts 15.0 months
+EMPLOYEE       22,648 a year, 27 for a useful hour, cash lasts 10.2 months. Takes 4 hours a week from you
+CONTRACTOR     34,960 a year, 39 for a useful hour, cash lasts 8.7 months. Takes 2 hours a week from you
+AGENT           1,800 a year, 3 for a useful hour, cash lasts 14.5 months. Takes 3 hours a week from you, and 8 hours a week stay with you
+EVEN AT     28 hours a week a contractor costs as much as a full-time person. You are below that: by the hour is cheaper
+CHEAPEST    agent for a useful hour. To keep the cash you have now it must bring or save 150 a month
 ```
 
-## Decision item for the named human
+The share of 0.6 is her log: 12 of the 20 hours are the same twelve questions.
 
-One decision bundles the change: the support role charter gains the follow-up routine, the writer and QA charters
-gain "Owns" lines, the support and release charters gain "Consulted on" lines. The talent operations agent writes the
-edits and attaches the validator output. The roster fix for the research role is not a role change, so it goes to
-the roster owner as a note.
+## The decision
 
-## Two weeks later
+| Option | For | Against |
+|---|---|---|
+| employee, 20 hours | cheapest person by the hour | cash from 15 months to about 10, for work that is 60 percent repetition |
+| contractor, 20 hours | ends when it has to | cash under 9 months |
+| **agent first, then 5 hours of a contractor** | cash lasts about 12 months | she checks the answers herself for a month |
 
-The support role's new KPI ("share of follow-ups sent within one working day") reads 94 percent. One follow-up
-was missed in these two weeks, against 11 in the 30 days before. Keep.
+The third line in numbers: 150 a month and 5 hours at 38 for 46 weeks, 8,740 a year or 728 a month. Together 878 a
+month. 60,000 / 4,878 = 12.3 months.
+
+**What she wrote down on day one:** the agent drafts, it never sends. After 30 days, if fewer than 8 in 10 drafts go
+out unchanged, it stops. If the contractor's hours pass 10 a week for two months, the question of a person comes back.
+
+She used task 1 of `work-samples.md` for the contractor. Two of three people answered message D with "I have updated the
+bank details". She did not have to interview them.
