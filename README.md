@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-  <img src="assets/header-light.png" alt="Head of People Agent: Hold AI agent roles to one charter and find ownership gaps. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
+  <img src="assets/header-light.png" alt="Head of People Agent: Person, contractor or AI agent: see the cost and the month your cash ends before you hire. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
 </picture>
 
 # Head of People Agent: AI agent org design
@@ -15,7 +15,7 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
 <h3><a href="#quick-install">Install</a> &nbsp;·&nbsp; <a href="https://github.com/bhaweshtibrewal/ai-agents">The whole AI crew</a></h3>
 
-<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="A captured run of hire_cost.py with invented numbers: an employee costs 22,648 a year and leaves 10.2 months of cash, a contractor 34,960 and 8.7 months, an agent 1,800 and 14.5 months with 8 hours a week left to the founder." width="100%"></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="A captured run of hire_cost.py with invented numbers: what an employee, a contractor and an agent cost and how long the cash lasts." width="100%"></picture></p>
 
 </div>
 
@@ -23,7 +23,31 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
 ## What it does
 
-**What it won't do:** hiring pipeline tasks and interview logistics (use the [Talent Operations Agent](https://github.com/bhaweshtibrewal/talent-operations-agent)) or day-one plans for a new joiner (use the [Training Onboarding Designer Agent](https://github.com/bhaweshtibrewal/training-onboarding-designer-agent)).
+<h3>Two weeks of hours before the advert</h3>
+
+<img align="right" src="assets/row-1.svg" alt="Two weeks of hours before the advert: quoted from the worked example" width="470">
+
+You write down what the work is first. Often most of it is the same few questions.
+
+<br clear="all">
+
+<h3>A day 30 rule from day one</h3>
+
+<img align="right" src="assets/row-2.svg" alt="A day 30 rule from day one: quoted from the worked example" width="470">
+
+The choice comes with the number that ends it.
+
+<br clear="all">
+
+<h3>A paid task with a trap in it</h3>
+
+<img align="right" src="assets/row-3.svg" alt="A paid task with a trap in it: quoted from the worked example" width="470">
+
+Three tasks with a marking key. One message asks for new bank details, to see who checks first.
+
+<br clear="all">
+
+**What it won't do:** the files of an AI agent (use the [Talent Operations Agent](https://github.com/bhaweshtibrewal/talent-operations-agent)) or day-one plans for a new joiner (use the [Training Onboarding Designer Agent](https://github.com/bhaweshtibrewal/training-onboarding-designer-agent)).
 
 <details>
 <summary><b>Everything it does, in full</b></summary>
@@ -53,8 +77,8 @@ It drafts. A named human decides, contacts people and signs. Both worked example
 <details>
 <summary><b>Repeat the runs on this page</b></summary>
 
-The terminal at the top is a captured run of the files in this repo. Nothing in it was edited, long lines are only
-wrapped. To repeat it:
+Every terminal on this page is a captured run of the files in this repo. Nothing in it was edited, long lines are only
+wrapped. To repeat them:
 
 ```bash
 git clone https://github.com/bhaweshtibrewal/head-of-people-agent
