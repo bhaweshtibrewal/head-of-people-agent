@@ -1,6 +1,6 @@
 # Head of People Agent
 
-> Head of People Agent: an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It compares an employee, a contractor and an AI agent in money and time, then gives you the advert, a paid work sample with a marking key and a day 30 check. It drafts and a human decides. Free under Apache-2.0.
+> Head of People Agent: an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. Person, contractor or AI agent: see the cost and the month your cash ends before you hire. A small script compares the three options with US or UK employer costs. Drafts only: a named human decides, contacts people and signs. Free under Apache-2.0.
 
 Head of People Agent is part of Bhawesh Tibrewal's AI Crew (https://github.com/bhaweshtibrewal/ai-agents).
 Made by Bhawesh Tibrewal. Source: https://github.com/bhaweshtibrewal/head-of-people-agent. Apache-2.0. See NOTICE.
