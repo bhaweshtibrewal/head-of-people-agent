@@ -2,6 +2,12 @@
 
 All notable changes to Head of people are listed here. Versions follow semantic versioning.
 
+## v0.5.1
+
+- The page has a new title: "Head of People: see what a hire really costs before you hire". What it runs in stands in the first line under it.
+- New part "Make this agent better": how to report a wrong answer or change the text in the browser, without a terminal.
+- `tools/check_repo.py` is the crew's current copy.
+
 ## v0.5.0
 
 - New: `hire_cost.py` compares an employee, a contractor and an AI agent for one job: a year's cost with US or UK employer costs, the cost of a useful hour, the month the cash ends and when it gives you no time back.
