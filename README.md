@@ -23,21 +23,21 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
 ## What it does
 
-<h3>The sum before the advert</h3>
-
-A small script puts an employee, a contractor and an AI agent side by side: the cost of a year with US or UK employer
-costs, the cost of a useful hour, how long your cash lasts after it and the hours it takes from you. The picture above is
-a real run with invented numbers.
-
-<h3>A paid task with traps and a key</h3>
-
-Three tasks of 90 minutes for support, content and a developer. Each has a trap that a careless reader falls into (one is
-a message that changes the bank details). A key of 10 points marks everybody the same way.
-
 **What it won't do:** hiring pipeline tasks and interview logistics (use the [Talent Operations Agent](https://github.com/bhaweshtibrewal/talent-operations-agent)) or day-one plans for a new joiner (use the [Training Onboarding Designer Agent](https://github.com/bhaweshtibrewal/training-onboarding-designer-agent)).
 
 <details>
 <summary><b>Everything it does, in full</b></summary>
+
+### The sum before the advert
+
+A small script puts an employee, a contractor and an AI agent side by side: the cost of a year with US or UK employer
+costs, the cost of a useful hour, how long your cash lasts after it and the hours it takes from you. The picture at the top is
+a real run with invented numbers.
+
+### A paid task with traps and a key
+
+Three tasks of 90 minutes for support, content and a developer. Each has a trap that a careless reader falls into (one is
+a message that changes the bank details). A key of 10 points marks everybody the same way.
 
 1. **Is there a job?** Two weeks of hours, each line marked same, judge, once or you.
 2. **The cost.** Employee, contractor and agent, with sources and dates for the employer's part.
